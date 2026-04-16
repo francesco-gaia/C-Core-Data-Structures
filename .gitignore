@@ -1,0 +1,24 @@
+# OS generated files
+*.DS_Store
+.DS_Store
+
+# Compiled Objects & Executables
+*.o
+*.out
+*.exe
+bin/
+obj/
+lib/
+
+# Datasets & Text Files (CRITICAL: prevents massive files)
+*.csv
+*.txt
+
+# Documentation Output
+html/
+latex/
+documentation/
+
+# Custom Test Folders
+edit_distance_test/
+
